@@ -1,0 +1,47 @@
+# This repo is PUBLIC and holds only the README, changelog and install scripts.
+# The game itself is uploaded to GitHub Releases, never committed. Nothing private may land here.
+
+# Game builds (go to Releases, not git)
+*.apk
+*.aab
+*.obb
+*.apks
+*.sha256
+Gutrilla.version.txt
+*.zip
+
+# Signing keys and anything secret
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.env
+.env*
+PhotonAppId*
+PhotonVoiceAppId*
+*AppId*.txt
+Secrets/
+
+# Never the game project
+Assets/
+Library/
+ProjectSettings/
+Packages/
+Art/
+Builds/
+Logs/
+Temp/
+*.unity
+*.meta
+*.cs
+
+# Local stuff the scripts create
+Install/platform-tools/
+Install/Save backups/
+Save backups/
+CLAUDE.local.md
+.claude/
+Thumbs.db
+desktop.ini
