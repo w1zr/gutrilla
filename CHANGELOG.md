@@ -2,12 +2,18 @@
 
 Newest first. Tags are `v<version>+<build>`; the build number only ever goes up.
 
-## Unreleased
+## 0.3.5 (build 8): first public release
 - First public release on GitHub.
 - New: **Update Gutrilla.bat** downloads the newest release, checks its SHA-256 checksum and installs it, keeping
   your saves. **Install Gutrilla.bat** fetches the newest release by itself when no APK is next to it.
 - New: the hub shows **UPDATE AVAILABLE** above the HOW TO PLAY notice when a newer release is out (checked once
   per launch; nothing happens when you're offline).
+- Underground bunker hub with new portals, a map vote board and a monster shelf (monsters bought in order).
+- Be the Monster: six monster gorillas (Seamripper, Hacksaw, Gristle, Silverback Rot, Sledge, Carver), all with
+  sharp pointy fingers. Hacksaw's chainsaw hides in its hand until you press Y.
+- Monsters remade low-poly and rough; CPU monsters hear footsteps and screams and gallop.
+- Gorilla-style arm movement (no thumbsticks), new player model and hands, death fade, eye pop and mouth shapes.
+- Installer fixes: no instant close, clearer messages for an offline or asleep headset, retry on a dropped copy.
 
 ## 0.3.3 (build 6)
 - Player model measured from the reference sheet, with finger and thumb bones for hand curl.
