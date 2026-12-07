@@ -2,6 +2,14 @@
 
 Newest first. Tags are `v<version>+<build>`; the build number only ever goes up.
 
+## 0.3.6 (build 9)
+- Be the Monster lobby with its own matchmaking, a cosmetics room, the GutrillaOS lobby computer, a winter update with snowballs.
+- New map: The Backrooms (built from two CC BY 4.0 models, see CREDITS.md).
+- One-poke private rooms; Sandbox monster test stand and gore dummies.
+- Faster movement, wall running, straight jumps, moving thumbs, arms-only first person, smoother arms.
+- Monster grabs and arm rips, better gore, clean respawn, no teleport on release, monsters no longer black, instant black on death.
+- Maps fixed and simplified.
+
 ## 0.3.5 (build 8): first public release
 - First public release on GitHub.
 - New: **Update Gutrilla.bat** downloads the newest release, checks its SHA-256 checksum and installs it, keeping
