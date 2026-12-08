@@ -2,6 +2,12 @@
 
 Newest first. Tags are `v<version>+<build>`; the build number only ever goes up.
 
+## 0.3.7 (build 10)
+- Hands sit exactly on your controllers; wall running works; Gutrillas a bit bigger; monsters smaller and only a little faster.
+- Real arm rips, two-hand grabs, knife stabs, claws, saw and hammer; monsters can keep tearing up the dead; only monsters grab, never in lobbies.
+- No wrist waiting panel (wait in the lobby); GutrillaOS computer in the Be the Monster lobby.
+- New clean stylized look for every map, the Backrooms and all lobbies; no floor clutter; new loading screen.
+
 ## 0.3.6 (build 9)
 - Be the Monster lobby with its own matchmaking, a cosmetics room, the GutrillaOS lobby computer, a winter update with snowballs.
 - New map: The Backrooms (built from two CC BY 4.0 models, see CREDITS.md).
