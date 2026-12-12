@@ -2,7 +2,13 @@
 
 Newest first. Tags are `v<version>+<build>`; the build number only ever goes up.
 
-## 0.3.8 (build 11)n- Gore: arms tear at the shoulder or elbow, real wound insides with splintered bone, torn-in-half guts and spine, skull wounds, better blood, blood soaking into fur.n- Snow and Christmas switched off until the winter update. Made mainly for Quest 3 / 3S.n## 0.3.7 (build 10)
+## 0.3.8 (build 11)
+- One map for now: The Backrooms, rebuilt bigger with textures and soft lighting; the Pit with two staircases, a dark pillar zone, a corkscrew corridor, an office, a narrow hallway; throwable chairs; glitch fixes.
+- Gore: arms tear at the shoulder or elbow, real wound insides with splintered bone, torn-in-half guts and spine, skull wounds, better blood, blood soaking into fur.
+- Screaming makes the whole eye bigger.
+- Snow and Christmas switched off until the winter update. Made mainly for Quest 3 / 3S.
+
+## 0.3.7 (build 10)
 - Hands sit exactly on your controllers; wall running works; Gutrillas a bit bigger; monsters smaller and only a little faster.
 - Real arm rips, two-hand grabs, knife stabs, claws, saw and hammer; monsters can keep tearing up the dead; only monsters grab, never in lobbies.
 - No wrist waiting panel (wait in the lobby); GutrillaOS computer in the Be the Monster lobby.
